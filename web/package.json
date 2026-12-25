@@ -1,0 +1,23 @@
+{
+  "name": "fjell-matchday-scoreboard",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 127.0.0.1",
+    "build": "vue-tsc -p src/tsconfig.json && vite build",
+    "test": "node --experimental-strip-types --test tests/*.mjs && npm run build"
+  },
+  "dependencies": {
+    "@fjell/schema": "https://codeload.github.com/fjellgrunn/schema/tar.gz/b73c7a57dffb9bb2b226257810a33ebb00d64fea",
+    "vue": "3.5.48",
+    "@fjell/vue": "https://codeload.github.com/fjellgrunn/vue/tar.gz/2772c0efc25190556ab2c3eb3977896e39c396ee"
+  },
+  "devDependencies": {
+    "typescript": "5.9.3",
+    "@types/node": "22.20.8",
+    "vite": "8.4.6",
+    "@vitejs/plugin-vue": "6.1.2",
+    "vue-tsc": "3.4.4"
+  }
+}

@@ -1,0 +1,188 @@
+[
+  {
+    "id": 0,
+    "registration": {
+      "kt": "registration",
+      "pk": 0,
+      "loc": [
+        {
+          "kt": "season",
+          "lk": "2026"
+        },
+        {
+          "kt": "team",
+          "lk": "harbor"
+        }
+      ]
+    },
+    "team": "harbor",
+    "player": {
+      "format": "fjell.view/1",
+      "key": {
+        "kt": "player",
+        "pk": "p7"
+      },
+      "view": "directory",
+      "fields": {
+        "name": "Mina Solberg"
+      }
+    },
+    "shirt": 7,
+    "goals": 1
+  },
+  {
+    "id": 1,
+    "registration": {
+      "kt": "registration",
+      "pk": 1,
+      "loc": [
+        {
+          "kt": "season",
+          "lk": "2026"
+        },
+        {
+          "kt": "team",
+          "lk": "harbor"
+        }
+      ]
+    },
+    "team": "harbor",
+    "player": {
+      "format": "fjell.view/1",
+      "key": {
+        "kt": "player",
+        "pk": "p8"
+      },
+      "view": "directory",
+      "fields": {
+        "name": "Jon Dahl"
+      }
+    },
+    "shirt": 1,
+    "goals": 0
+  },
+  {
+    "id": 2,
+    "registration": {
+      "kt": "registration",
+      "pk": 2,
+      "loc": [
+        {
+          "kt": "season",
+          "lk": "2026"
+        },
+        {
+          "kt": "team",
+          "lk": "harbor"
+        }
+      ]
+    },
+    "team": "harbor",
+    "player": {
+      "format": "fjell.view/1",
+      "key": {
+        "kt": "player",
+        "pk": "p9"
+      },
+      "view": "directory",
+      "fields": {
+        "name": "Liv Fosse"
+      }
+    },
+    "shirt": 9,
+    "goals": 1
+  },
+  {
+    "id": 3,
+    "registration": {
+      "kt": "registration",
+      "pk": 0,
+      "loc": [
+        {
+          "kt": "season",
+          "lk": "2026"
+        },
+        {
+          "kt": "team",
+          "lk": "summit"
+        }
+      ]
+    },
+    "team": "summit",
+    "player": {
+      "format": "fjell.view/1",
+      "key": {
+        "kt": "player",
+        "pk": "p11"
+      },
+      "view": "directory",
+      "fields": {
+        "name": "Eli Nord"
+      }
+    },
+    "shirt": 7,
+    "goals": 1
+  },
+  {
+    "id": 4,
+    "registration": {
+      "kt": "registration",
+      "pk": 1,
+      "loc": [
+        {
+          "kt": "season",
+          "lk": "2026"
+        },
+        {
+          "kt": "team",
+          "lk": "summit"
+        }
+      ]
+    },
+    "team": "summit",
+    "player": {
+      "format": "fjell.view/1",
+      "key": {
+        "kt": "player",
+        "pk": "p12"
+      },
+      "view": "directory",
+      "fields": {
+        "name": "Ola Vik"
+      }
+    },
+    "shirt": 1,
+    "goals": 0
+  },
+  {
+    "id": 5,
+    "registration": {
+      "kt": "registration",
+      "pk": 2,
+      "loc": [
+        {
+          "kt": "season",
+          "lk": "2026"
+        },
+        {
+          "kt": "team",
+          "lk": "summit"
+        }
+      ]
+    },
+    "team": "summit",
+    "player": {
+      "format": "fjell.view/1",
+      "key": {
+        "kt": "player",
+        "pk": "p13"
+      },
+      "view": "directory",
+      "fields": {
+        "name": "Ida Lund"
+      }
+    },
+    "shirt": 10,
+    "goals": 0
+  }
+]

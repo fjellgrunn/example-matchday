@@ -1,0 +1,20 @@
+{
+  "format": "fjell.selection/1",
+  "component": "example-matchday",
+  "repository": "fjellgrunn/example-matchday",
+  "language": "multiple",
+  "version": "0.1.0",
+  "distribution": "source",
+  "question": "How can a scorekeeper share a correction without rewriting the original result?",
+  "why": "Trace a guarded correction across two checked DuckDB editions, an optional MongoDB and Redis lab, a Python Streamlit desk and a Vue reader.",
+  "constraints": "Synthetic match with one writer during capture and simulated roles. A file proves shape only. Use a single component for a smaller job.",
+  "verify": [
+    "python -m pip install -r requirements.txt",
+    "python -m pytest -q",
+    "python matchday.py --check",
+    "cd web && npm ci && npm test"
+  ],
+  "example": "matchday.py",
+  "playbook": "docs/playbooks.md",
+  "expected": "The initial 2–1 result becomes 1–1. A stale correction fails. Both public editions remain readable."
+}
