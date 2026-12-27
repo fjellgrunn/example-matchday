@@ -1,12 +1,10 @@
-[![Fjell · Matchday · Trace one goal across three stores](docs/cover.jpg)](https://getfjell.com/)
+# Matchday · Publish two revisions of a report
 
-# Matchday
+This Python and Vue application updates one Item at an expected revision, stores the original and corrected datasets in DuckDB and exports a JSON file. Vue validates both editions before displaying them. The default example runs locally in memory. An optional test uses MongoDB for writes and Redis for cached reads.
 
-At the final whistle Harbor leads Summit 2–1. The referee disallows Mina’s goal. How can a Python scorekeeper publish a new result to a Vue scoreboard and keep the first result intact? And why does the other number seven still have her goal?
+The sample changes the goal count on appearance `0`. The original report stays at 2–1 and the correction produces 1–1. Another appearance refers to a registration with the same local ID under a different parent. Its count must stay unchanged.
 
-Both number sevens have registration **0**. Harbor and Summit are different parents. The match has a separate appearance for each player. This example follows those identities across a guarded write, two closed DuckDB editions, a public file and a second language. All players and matches are fictional.
-
-[Scorekeeper](office.py) · [Match desk](matchday.py) · [Scoreboard](web/src/App.vue) · [Agent guide](AGENTS.md) · [Playbooks](docs/playbooks.md)
+[Online example](https://getfjell.com/example-matchday.html) · [Streamlit form](office.py) · [Python application](matchday.py) · [Vue reader](web/src/App.vue) · [Checks](docs/playbooks.md) · [Agent instructions](AGENTS.md)
 
 ## Run the scorekeeper
 
@@ -18,7 +16,7 @@ python matchday.py --check
 python -m streamlit run office.py --server.address 127.0.0.1
 ```
 
-The first check reproduces the bundled example. In the local app select Mina Solberg, change **Goals** to **0**, save and download **match-42.json**. The two results should be 2–1 and 1–1. Toggle off the referee controls to try a spectator’s view. This is a simulated role in a private practice session.
+The first check reproduces the bundled example. In the local app select Mina Solberg, change **Goals** to **0**, save and download **match-42.json**. The two results should be 2–1 and 1–1. Toggle off the referee controls to try a spectator’s view. The role switch simulates permissions on local data.
 
 ## Open the scoreboard
 
@@ -79,8 +77,8 @@ npm ci
 npm test
 ```
 
-The service tests run when the lab URLs are set. The local implementation assumes a single writer when collecting the fixture. For a real league, use a consistent database snapshot, decide who may publish each result and verify its provenance. A well-formed JSON file alone cannot do that. The practice clock advances one millisecond per correction. The cache cannot commit changes.
+The service tests run when the lab URLs are set. The local implementation assumes a single writer when collecting the fixture. For a deployed service, use a consistent database snapshot, decide who may publish each result and verify its provenance. A well-formed JSON file alone cannot do that. The practice clock advances one millisecond per correction. The cache cannot commit changes.
 
-The Python dependency review found [a Pillow advisory](https://github.com/advisories/GHSA-rr9w-vmjp-9cg9) with no patched PyPI version at verification. Streamlit depends on Pillow. This example displays one checked-in illustration and does no image arithmetic. Keep uploads limited to the browser’s JSON reader and recheck before deploying elsewhere.
+The dependency review for the original release found [a Pillow advisory](https://github.com/advisories/GHSA-rr9w-vmjp-9cg9) with no patched PyPI version at verification. Streamlit depends on Pillow. This example displays one checked-in illustration and does no image arithmetic. Keep uploads limited to the browser’s JSON reader and recheck before deploying elsewhere.
 
 This is a v0.1.0 source example. See [LICENSE](LICENSE).
